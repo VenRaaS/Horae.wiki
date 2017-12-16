@@ -54,5 +54,5 @@ projects/_/buckets/${BUCKET_NAME}/notificationConfigs/${SERIAL_NUM}
 * [Cloud Pub/Sub Client Libraries](https://cloud.google.com/pubsub/docs/reference/libraries#client-libraries-install-python)
   * [PubSub python client returning StatusCode.UNAVAILABLE](https://stackoverflow.com/questions/46788681/google-pubsub-python-client-returning-statuscode-unavailable)
   * [Pub/Sub Subscriber does not catch & retry UNAVAILABLE errors](https://github.com/GoogleCloudPlatform/google-cloud-python/issues/4234)
-  * [Python PubSub consumer high cpu usage](https://github.com/GoogleCloudPlatform/google-cloud-python/issues/3965)
+  * [Pub / Sub Subscriber: CPU Usage eventually spikes to 100%](https://github.com/GoogleCloudPlatform/google-cloud-python/issues/4600)
 * [cloud-pubsub-samples-python](https://github.com/GoogleCloudPlatform/cloud-pubsub-samples-python/blob/master/cmdline-pull/pubsub_sample.py)
