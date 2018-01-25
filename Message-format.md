@@ -1,3 +1,7 @@
+## Message from PULL API
+
+An example response of API `client.projects().subscriptions().pull` shows as below.
+
 ```
 {  
     "receivedMessages":[  
@@ -5,12 +9,12 @@
             "ackId":"XkASTDoERElTK0MLKlgRTgQhIT4wPkVTRFAGFixdRkhRNxkIaFEOT14jPzUgKEUQAQgUBXx9cV9QdV1ZGgdRDRlyfGd0aAlFAQARUipVWxENem1cVzlTChx1fmF9aFIVBwpFVlaZ8pqp7P9qZho9XxJLLD5-MTFFQQ",
             "message":{  
                 "attributes":{  
-                    "bucketId":"ven-cust-gohappy",
+                    "bucketId":"ven-cust-sohappy",
                     "eventTime":"2018-01-25T10:49:52.973035Z",
                     "eventType":"OBJECT_FINALIZE",
-                    "notificationConfig":"projects/_/buckets/ven-cust-gohappy/notificationConfigs/18",
+                    "notificationConfig":"projects/_/buckets/ven-cust-sohappy/notificationConfigs/18",
                     "objectGeneration":"1516877392973035",
-                    "objectId":"tmp/titantech_gocc_20171121.tar.gz",
+                    "objectId":"tmp/sohappy_gocc_20171121.tar.gz",
                     "overwroteGeneration":"1516877355882226",
                     "payloadFormat":"JSON_API_V1",
                     "resource":"projects/_/buckets/ven-cust-gohappy/objects/tmp/titantech_gocc_20171121.tar.gz#1516877392973035"
