@@ -1,6 +1,6 @@
 ## Message from PULL API
 
-An example response of API `client.projects().subscriptions().pull` shows as below.
+An example response of API `pubsub.projects.subscriptions.pull` shows as below.
 
 ```
 {  
