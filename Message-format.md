@@ -17,7 +17,7 @@ An example response of API `pubsub.projects.subscriptions.pull` shows as below.
                     "objectId":"tmp/sohappy_gocc_20171121.tar.gz",
                     "overwroteGeneration":"1516877355882226",
                     "payloadFormat":"JSON_API_V1",
-                    "resource":"projects/_/buckets/ven-cust-gohappy/objects/tmp/titantech_gocc_20171121.tar.gz#1516877392973035"
+                    "resource":"projects/_/buckets/..."
                 },
                 "data":"ewogICJraW5kIjogInN0b3JhZ2Ujb2JqZWN0...",
                 "messageId":"27573082866805",
