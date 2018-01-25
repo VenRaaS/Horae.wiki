@@ -26,3 +26,6 @@ An example response of API `pubsub.projects.subscriptions.pull` shows as below.
         }
     ]
 }
+
+### Fields brief
+* **ackId**
