@@ -19,7 +19,7 @@ An example response of API `pubsub.projects.subscriptions.pull` shows as below.
                     "payloadFormat":"JSON_API_V1",
                     "resource":"projects/_/buckets/..."
                 },
-                "data":"ewogICJraW5kIjogInN0b3JhZ2Ukfdurmmfithigtmoiytbogkkyhikyiymiyjb2JqZWN0...",
+                "data":"ewogICJraW5kIjogInN0b3JhZ2Ukfdurmmfithigtmoiytbogkkyyiymiyjb2JqZWN0...",
                 "messageId":"27573082866805",
                 "publishTime":"2018-01-25T10:49:53.189Z"
             }
