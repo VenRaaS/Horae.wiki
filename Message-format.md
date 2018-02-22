@@ -1,4 +1,4 @@
-## Message from PULL [API](https://developers.google.com/apis-explorer/#p/pubsub/v1/)
+### [Message](https://cloud.google.com/pubsub/docs/reference/rest/v1/PubsubMessage) from PULL [API](https://developers.google.com/apis-explorer/#p/pubsub/v1/)
 
 An example response of API `pubsub.projects.subscriptions.pull` shows as below.
 
@@ -26,6 +26,6 @@ An example response of API `pubsub.projects.subscriptions.pull` shows as below.
         }
     ]
 }
-
-### Fields brief
+```
+#### Fields brief
 * **ackId**
