@@ -1,5 +1,6 @@
-### [Message](https://cloud.google.com/pubsub/docs/reference/rest/v1/PubsubMessage) from PULL [API](https://developers.google.com/apis-explorer/#p/pubsub/v1/)
-
+### [PubsubMessage](https://cloud.google.com/pubsub/docs/reference/rest/v1/PubsubMessage)
+### [Publish messages to a topic](https://cloud.google.com/pubsub/docs/publisher#pubsub-publish-message-protocol)
+### Message from PULL [API](https://developers.google.com/apis-explorer/#p/pubsub/v1/)
 An example response of API `pubsub.projects.subscriptions.pull` shows as below.
 
 ```
