@@ -16,11 +16,13 @@ Google Cloud Pub/Sub could be thought as a Slack for applications - message chan
 
 ## Notification Configuration and Consumption
 ### [Applying notification to a bucket](https://cloud.google.com/storage/docs/reporting-changes#enabling) with [gsutil](https://cloud.google.com/storage/docs/gsutil/commands/notification)
+#### [create, topic and binding a bucket](https://cloud.google.com/storage/docs/reporting-changes#enabling)
 `$ gsutil notification create -t bucket_ven-custs -f json gs://${BUCKET NAME}`
 ```
 Created Cloud Pub/Sub topic ${TOPIC_NAME}
 Created notification config projects/_/buckets/ven-cust-gohappy/notificationConfigs/16
 ```
+#### [list](https://cloud.google.com/storage/docs/reporting-changes#listing)
 
 ### Subscriptions creation with [gcloud](https://cloud.google.com/sdk/gcloud/reference/beta/pubsub/)
 `$ gcloud beta pubsub subscriptions create pull_bucket_ven-custs --topic bucket_ven-custs`
