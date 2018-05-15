@@ -24,7 +24,7 @@ Created notification config projects/_/buckets/ven-cust-gohappy/notificationConf
 ```
 #### [list](https://cloud.google.com/storage/docs/reporting-changes#listing)
 
-### Subscriptions creation with [gcloud](https://cloud.google.com/sdk/gcloud/reference/beta/pubsub/)
+### Subscriptions creation with [gcloud pubsub subscriptions](https://cloud.google.com/sdk/gcloud/reference/pubsub/subscriptions/)
 `$ gcloud beta pubsub subscriptions create pull_bucket_ven-custs --topic bucket_ven-custs`
 ```
 Created subscription [${SUBSCRIPTIONS_NAME}]
