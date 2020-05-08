@@ -9,10 +9,10 @@ Google Cloud Pub/Sub could be thought as a Slack for applications - message chan
 ![](https://cloud.google.com/pubsub/images/push_pull.svg)
 
 ## Batch Data Ingestion Flow
-![](https://drive.google.com/uc?id=0B78KhWqVkVmtTjhfX1ZHaFkteEE)
+![](https://raw.githubusercontent.com/VenRaaS/Horae/master/doc/img/batch_data_ingest_flow.PNG)
 
 ### Customer Bucket Notification
-![](https://drive.google.com/uc?id=0B78KhWqVkVmteGxtWWNHY3dEUWc)
+![](https://raw.githubusercontent.com/VenRaaS/Horae/master/doc/img/gcs_pubsub_notification.PNG)
 
 ## Notification Configuration and Consumption
 ### [Applying notification to a bucket](https://cloud.google.com/storage/docs/reporting-changes#enabling) with [gsutil](https://cloud.google.com/storage/docs/gsutil/commands/notification)
